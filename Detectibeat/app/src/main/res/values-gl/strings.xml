@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="again">Xogar de novo</string>
+    <string name="back">Voltar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="credits">Créditos</string>
+    <string name="emptyrecords">Todavía non hay rexistros</string>
+    <string name="everything">Un xogo de</string>
+    <string name="fonts">Fontes</string>
+    <string name="food">Catering</string>
+    <string name="graphics">Gráficos</string>
+    <string name="handmade">Feitos a man por</string>
+    <string name="help">Axuda</string>
+    <string name="helpagain">Oh... Proba de novo!</string>
+    <string name="helpend1">Ben! Agora ve a XOGAR</string>
+    <string name="helpend2">e ponte a proba</string>
+    <string name="helpfly1">Toca o lado esquerdo</string>
+    <string name="helpfly2">da pantalla para voar</string>
+    <string name="helpshot1">Toca o lado dereito</string>
+    <string name="helpshot2">da pantalla para disparar</string>
+    <string name="landscape">para xogar en horizontal</string>
+    <string name="music">Música</string>
+    <string name="night">Modo noite</string>
+    <string name="options">Opcións</string>
+    <string name="play">XOGAR</string>
+    <string name="records">Rexistros</string>
+    <string name="resume">Continuar</string>
+    <string name="rotate">Rota a pantalla</string>
+    <string name="score">PUNTOS</string>
+    <string name="sound">Son</string>
+    <string name="thanks">Grazas a</string>
+    <string name="thxmom">grazas mai</string>
+    <string name="touch">Toca para comezar</string>
+    <string name="rusure">Está seguro?</string>
+</resources>

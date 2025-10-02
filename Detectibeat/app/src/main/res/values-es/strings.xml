@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="play">JUGAR</string>
+    <string name="options">Opciones</string>
+    <string name="help">Ayuda</string>
+    <string name="credits">Créditos</string>
+    <string name="resume">Continuar</string>
+    <string name="back">Volver</string>
+    <string name="everything">Un juego de</string>
+    <string name="thanks">Agradecimientos</string>
+    <string name="fonts">Fuentes</string>
+    <string name="food">Catering</string>
+    <string name="thxmom">gracias mamá</string>
+    <string name="score">PUNTOS</string>
+    <string name="records">Récords</string>
+    <string name="again">Jugar de nuevo</string>
+    <string name="rotate">Gira la pantalla</string>
+    <string name="landscape">para jugar en horizontal</string>
+    <string name="touch">Toca para empezar</string>
+    <string name="night">Modo noche</string>
+    <string name="sound">Sonido</string>
+    <string name="music">Música</string>
+    <string name="emptyrecords">Todavía no hay récords</string>
+    <string name="helpfly1">Toca el lado izquierdo</string>
+    <string name="helpshot1">Toca el lado derecho</string>
+    <string name="helpfly2">de la pantalla para volar</string>
+    <string name="helpshot2">de la pantalla para disparar</string>
+    <string name="helpagain">Oh... ¡Inténtalo de nuevo!</string>
+    <string name="helpend1">¡Bien! Ahora ve a JUGAR</string>
+    <string name="helpend2">y ponte a prueba</string>
+    <string name="graphics">Gráficos</string>
+    <string name="handmade">Hechos a mano por</string>
+    <string name="confirm">Confirmar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="rusure">¿Seguro?</string>
+</resources>
