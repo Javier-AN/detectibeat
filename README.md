@@ -15,3 +15,27 @@ Detectibeat es un sencillo juego para Android hecho como proyecto estudiantil. L
 - Tiene 7 escenas distintas.
 - Tiene efectos sonoros al realizar disparos.
 - El fondo del juego tiene un scroll automático con efecto Parallax de 3 capas.
+
+# Créditos
+
+## Música
+
+#### Sing Swing Bada Bing
+
+Doug Maxwell
+
+Media Right Productions
+ 
+#### Tango Bango
+
+E's Jammy Jams
+
+## Fuentes de texto
+
+#### Thi
+
+[Tudor Baniu](https://www.tudy1311.com/)
+
+#### Eighty Percent
+
+Caps. Brandon S.
